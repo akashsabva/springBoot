@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: store
+  datasource:
+    url: jdbc:oracle:thin:@192.168.10.188:1521:orcl #jdbc:mysql://localhost:3306/store?createDatabaseIfNotExist=true
+    username: SOUAT
+    password: tata
+    driver-class-name: oracle.jdbc.OracleDriver
+  jpa:
+    hibernate:
+      ddl-auto: none
+    show-sql: true
+juspay:
+  apiUrl: https://payments.juspay.com
+defaultPaymentGateway: JUSPAY
+mail:
+  host: https://smtp.google.com
+  port: 5761
+pms:
+  defaultDiscount: 5
